@@ -1,0 +1,8 @@
+nuscenes-devkit
+ultralytics
+scikit-learn
+numpy
+opencv-python
+matplotlib
+pandas
+pyquaternion
