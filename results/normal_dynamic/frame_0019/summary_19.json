@@ -1,0 +1,26 @@
+{
+    "mode": "normal",
+    "fusion": "dynamic",
+    "samples": 1,
+    "sample_index": 19,
+    "sample_token": "9ee4020153674b9e9943d395ff8cfdf3",
+    "camera_detections": 11,
+    "lidar_clusters": 5,
+    "matched_targets": 0,
+    "camera_metrics": {
+        "TP": 8,
+        "FP": 3,
+        "FN": 15,
+        "precision": 0.7272727272727273,
+        "recall": 0.34782608695652173,
+        "F1": 0.4705882352941176
+    },
+    "fusion_metrics": {
+        "TP": 8,
+        "FP": 3,
+        "FN": 15,
+        "precision": 0.7272727272727273,
+        "recall": 0.34782608695652173,
+        "F1": 0.4705882352941176
+    }
+}
